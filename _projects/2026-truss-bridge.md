@@ -5,7 +5,7 @@ description: Class project
 technologies:
   - Excel
 featured: false   # change to true to always show this project on your home page
-image: /assets/images/bridge.png
+image: /assets/images/bridge.webp
 imagealt: Pedestrian Warren truss bridge design
 ---
 
