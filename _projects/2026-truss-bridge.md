@@ -11,18 +11,11 @@ imagealt: Pedestrian bridge spanning a river designed using a Warren truss
 
 >
 
-As part of a class project...Lorem ipsum dolor sit amet, consectetur adipiscing elit. Ut nec accumsan leo. Pellentesque ornare orci enim, vitae vestibulum nibh rutrum in. Donec pharetra risus nec ipsum fringilla, et mattis tortor auctor. Duis tortor ante, posuere ut odio a, scelerisque interdum purus. Pellentesque ornare orci enim, vitae vestibulum nibh rutrum in. Donec pharetra risus nec ipsum fringilla, et mattis tortor auctor. Duis tortor ante, posuere ut odio a, scelerisque interdum purus. Aenean faucibus luctus est, sed bibendum tellus. Nulla et magna urna. Morbi a ipsum sollicitudin, rhoncus risus volutpat, ultricies nunc. Quisque mollis finibus ante id imperdiet. Quisque vehicula elit sit amet felis facilisis fermentum.
-
-
-Aenean faucibus luctus est, sed bibendum tellus. Nulla et magna urna. Morbi a ipsum sollicitudin, rhoncus risus volutpat, ultricies nunc. Quisque mollis finibus ante id imperdiet. Quisque vehicula elit sit amet felis facilisis fermentum.
-
+As part of a class project, I had to design a pedestrian truss bridge that spans 12 meters and is able to withstand an external load of 30 kN. The bridge must have a factor of safety of 2 and a maximum deflection of 25 mm. Additionally, the bridge is supported by a pin at one end and a roller at the other end, and is built of planar, pin-jointed trusses. For my design, I selected a Warren truss design and a truss height of 2 meters in order to minimize the mass of the bridge. 
 
 This is how I solved the problem:
 
-
-![Deflection Spreadsheet]({{ '/assets/images/deflection-spreadsheet.png' | relative_url }})
-
-![Bridge Mass Spreadsheet]({{ '/assets/images/bridge-mass-spreadsheet.png' | relative_url }})
+I began by calculating how much force each lower joint of the bridge experiences due to the distributed load. Then, I used the method of joints to calculate the magnitude and sense of the force in each truss member. 
 
 ![Math 1]({{ '/assets/images/pg1.png' | relative_url }})
 
@@ -30,14 +23,25 @@ This is how I solved the problem:
 
 ![Math 3]({{ '/assets/images/pg3.png' | relative_url }})
 
+Then, I selected structural steel as the material for the bridge. I selected this material because its yield strength was suitable for the maximum tensile and compressive forces experienced by the truss members. Using the equation for factor of safety and the material properties of structural steel, I calculated the maximum possible cross sectional area of each truss member. 
+
+Next, I used the virtual work method to calculate the minimum possible cross sectional area of each truss member by rearranging the deflection equation to solve for area. I used the maximum deflection value of 25 mm. 
+
+![Deflection Spreadsheet]({{ '/assets/images/deflection-spreadsheet.png' | relative_url }})
+
 ![Math 4]({{ '/assets/images/pg4.png' | relative_url }})
 
 ![Math 5]({{ '/assets/images/pg5.png' | relative_url }})
 
 ![Math 6]({{ '/assets/images/pg6.png' | relative_url }})
 
+Selecting the calculated area as the cross sectional area of the bridge, I calculated the mass of the bridge itself. 
+
+![Bridge Mass Spreadsheet]({{ '/assets/images/bridge-mass-spreadsheet.png' | relative_url }})
+
+Below is the final design of the bridge:
+
 ![Math 7]({{ '/assets/images/pg7.png' | relative_url }})
 
-Aenean tincidunt aliquam arcu, in euismod dui dapibus eu. In placerat, mi et ultrices consequat, quam ligula cursus mauris, in semper neque nibh at est. Maecenas hendrerit dignissim porta. Phasellus nec fringilla dolor. Etiam efficitur nisi sit amet velit pharetra feugiat. Etiam ultrices turpis at leo semper, eleifend scelerisque neque malesuada. Aliquam molestie congue rhoncus. Donec blandit neque dolor, nec tristique mi pretium ac. Mauris tincidunt ullamcorper magna, nec pellentesque mi sagittis quis.
 
 
